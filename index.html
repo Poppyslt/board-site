@@ -288,7 +288,7 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 </style>
 </head>
 <body>
-<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-01 20:05，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
+<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-01 20:14，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
 <div class="app">
 <aside class="side">
   <div class="logo">
@@ -339,7 +339,7 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
         <span class="avatar" style="width:30px; height:30px; flex-basis:30px; font-size:12px">礼</span>
       </div>
     </div>
-    <div class="date-line"><span id="today-date">—</span><span class="date-extra" style="color:#B9C4D6">|</span><span class="date-extra">舆情窗口每日 19:00 检查 · 仅收录殷一行发布的顾客差评</span><span class="date-extra" id="last-sync"></span></div>
+    <div class="date-line"><span id="today-date">—</span></div>
   </div>
 
   <div class="content">
@@ -822,7 +822,9 @@ function renderSentiment(){
     var gmap=all.filter(function(r){return r['平台']==='Google Map';}).length;
     var xhs=all.filter(function(r){return r['平台']==='小红书';}).length;
     var low=all.filter(function(r){return r['星级']===1;}).length;
-    var html='<div class="sent-note"><span><b>顾客差评舆情窗口</b> · 仅展示「马来营运部」群内殷一行发布的顾客差评，不含群内其他讨论</span><span>共 '+all.length+' 条 · 每日 19:00 检查更新</span></div>';
+    var latest='';
+    all.forEach(function(r){var d=String(r['发布时间']||'').slice(0,10);if(d&&d>latest)latest=d;});
+    var html='<div class="sent-note"><span><b>顾客差评舆情窗口</b> · 舆情窗口每日 19:00 检查 · 仅收录殷一行发布的顾客差评</span><span>共 '+all.length+' 条'+(latest?' · 最近更新 '+latest:'')+'</span></div>';
     html+='<div class="sent-stats"><span class="sent-stat"><b>'+all.length+'</b>条差评</span><span class="sent-stat"><b>'+low+'</b>条 1 星</span><span class="sent-stat"><b>'+gmap+'</b>条 Google Map</span><span class="sent-stat"><b>'+xhs+'</b>条 小红书</span></div>';
     if(!all.length)html+='<div class="empty">暂未收录殷一行发布的顾客差评</div>';
     all.forEach(function(r){
