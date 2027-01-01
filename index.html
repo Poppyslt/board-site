@@ -347,7 +347,7 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 </style>
 </head>
 <body>
-<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-02 00:34，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
+<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-02 00:52，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
 <div class="app">
 <aside class="side">
   <div class="logo">
@@ -654,25 +654,11 @@ function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
       {m:'市场调研数据',v:'待填',src:'一页纸补入 · 顾客满意',path:['针对差评/反馈及调研发现的关键路径：待填']}
     ]}
   ];
-  /* 早期提交材料：已并入更新版看板 / 已由「团队月历」模块承接，保留原文备查，不重复计入「已提交」份数 */
-  var SM_DOCS_OLD=[
-    {who:'王顺成',board:'1 马来西亚营运一店',tag:'IOI 一页纸',cls:'lai',title:'2027年1月国际部重点工作一页纸（IOI 门店）',file:'国际部重点一页纸（王顺成）.xlsx · 工作表「10月」',merged:'门店目标与关键路径已并入 ① 更新版「营运目标看板」IOI 门店；食材成本率、月度营业总额关键路径以更新版为准，本页仅留档备查。',summary:'IOI 人事成本率 22%、食材成本率 36%、月度营业总额 630000；全平台顾客满意度目标 4.7 分。其余目标与关键路径多处待填。',sections:[
-      {h:'顾客满意',lines:['全平台顾客满意度：目标 4.7 分；差评产生当天复盘会议，与当事人/当班次员工交流复盘找出原因与赋能解决','市场调研数据：展开待填；关键路径（暂无）']},
-      {h:'生意管理 · 门店目标发布',lines:['月度人事成本率 IOI 22%；关键路径：计时工调整至剁鸡岗位、日均营业额稳定 21000、排班结构调整','食材成本率 IOI 36%；关键路径：按《马来餐厅物料验收标准》每日验收、管控员工餐与报废录入、管控收货端与盘点端','月度营业总额 IOI 630000；5 项关键动作：写字楼午间地推日均 20 份套餐、WhatsApp 私域新增 500 位、新增 1 家写字楼签约、新年抽红包活动、新增 1 家长期团餐顾客','BJ 门店三项目标及关键路径：待填']},
-      {h:'市场活动承接 / 标准落地 / 团队建设',lines:['市场活动承接 IOI/BJ：待填（eg.堂食同比提升xx%)','产品管理（产品改善/训练/检视/上新下架）、食品安全（上月月检结果/改善情况）、供应链和设备、人员发展数量、店长及训练教练能力训练：目标与关键路径均待填']}
-    ]},
-    {who:'王欢',board:'1 马来西亚营运二店',tag:'BJ 一页纸',cls:'pmo',title:'国际部重点工作一页纸（BJ 门店）',file:'王欢.xlsx · 工作表「10月」',merged:'门店目标已并入 ① 更新版「营运目标看板」BJ 门店，并补入顾客满意（GM 评分 ≥4.5 分及 5 条关键路径，来自国际部重点一页纸(1).xlsx）；本页仅留档备查。',summary:'BJ 人事成本率 25%、食材成本率 37%、月度营业总额 520K；含人力结构、报货验收/应产率/报废与营收三大关键路径。',sections:[
-      {h:'生意管理 · 月度人事成本率 25%',lines:['12月8号营业，马来本地人力支出33000MR，占比10%；外劳与国内支援工资未统计','①外劳：126*27=3400，宿舍补贴350/月，合计3750/人/月，上限6名','②兼职：13MR/H，适用于前厅，上班时间<7小时，兼职不低于8人','③全职：2200/2400/月，加班工资17/18每小时，每日加班≤1h','④汰换：面试-试工-入职-好员工：10-5-2-1，持续招募，季度汰换10%']},
-      {h:'生意管理 · 食材成本率 37%',lines:['①报货验收：值班经理每日按验收标准对原材料重量抽样称重，重点抽检鸡、菠萝；净菜质量问题走突发事件处理流程','②应产率：主要原材料纳入应产率核算表，每天核算、差异项周复盘；差异低于0.8%','③报废：每日班次中报废、打烊报废录入BOH，报废占比低于0.8%']},
-      {h:'生意管理 · 月度营业总额 520K',lines:['①会员：新增会员3100人，月消费频次增加0.5次，带来营收46K','②商圈渗透：whatsapp社群人数不低于300人，为斋月与春节积累私域流量，第一月暂不定社群营收目标','③QSC提升：Alen 报货落地每周断货≤1次；多多梳理陈列标准、Alen 追踪陈列断货每周≤1次；Alen 输出解冻SOP；生产计划梳理并带训管理组与炒菜岗员工']},
-      {h:'其余模块',lines:['顾客满意（全平台满意度/市场调研数据）、市场活动承接、产品管理、食品安全、供应链和设备、团队建设：目标与关键路径待填']}
-    ]},
-    {who:'朱鲁阳',board:'2 新加坡及加盟',tag:'1月项目月历',cls:'lai',title:'2027年1月新加坡项目月历',file:'朱鲁阳.xlsx · 工作表「1月项目月历」（12.29 文件夹已不含该文件）',merged:'内容已由「团队月历」模块（实时嵌入 team.sunlitong.top，页面内可直接切换各人月历与协同项）承接；本页保留早期提交版本备查。',summary:'含 12 项新加坡项目组重点事项（网规选址、营建装修、人事训练、产品菜单、品牌市场、食安、供应链、数字化、财务、法务、精益运营、项目管理）及 1 月日历节点。',sections:[
+  var SM_DOCS=[
+    {who:'朱鲁阳',board:'2 新加坡及加盟',tag:'1月项目月历',cls:'lai',title:'2027年1月新加坡项目月历',file:'朱鲁阳.xlsx · 工作表「1月项目月历」（原文件已不在 12.29 文件夹，内容与「团队月历」模块一致）',summary:'含 12 项新加坡项目组重点事项（网规选址、营建装修、人事训练、产品菜单、品牌市场、食安、供应链、数字化、财务、法务、精益运营、项目管理）及 1 月日历节点。',sections:[
       {h:'12 项重点事项',lines:['1、网规选址（李梦/罗晓研/慧敏）：1月推进 Asia Square、Suntec 租约签订；Jurong Point 租赁谈判，落实扣点、5月接场/7月交场、立面优化及 AEI 风险赔偿条款','2、营建装修（李梦/张洋/钱涛/慧敏团队）：12月底完成厨房图纸及设计沟通，1月全套细化图纸、Asia Square 进场拆除、装修供应商初选考察与意向锁定','3、人事训练（钱小羊/吴多霞/慧妮团队）：1月28日前确定国内支援团队（2名店长＋4名管理组），珍宝爱德华赴马来带训、新加坡本地管理组招聘、国际版营运训练系统应用','4、产品菜单（李小乐/张燕/殷一行）：12月底完成 Asia Square 全套菜单规划；1月二轮确认、标准成本、最终定价、设备打样与拍摄；2–3月冒菜和啤酒拍摄设计','5、品牌市场（殷一行/文晴/iRene团队）：1月8日前完成 Asia Square 品牌营销倒排表并与珍宝共识；VIS、开业活动初稿、账号矩阵、服务商建联与预热日历；本地市场经理 3 月入职','6、食安与健康（方皓/Ashley/Wendy）：1月赴新加坡培训并梳理食安 SOP 资料；完成全量产品送检计划，3月回传资料','7、供应链（董小磊/张霞/Ashley）：1月完成供货方案及合同签订，逐单明确生产/船期/清关/到场计划，首批包材清单并国内下单','8、数字化（李清清/珍宝IT总）：1月完成点单收银场景、会员（含储值）方案确认、POS/IT 设备定型下单；1–2月推进图像识别集成开发','9、财务（杨维良/Angie&珍宝财务总）：代理记账鸿信国际合作细节、DBS 权限开通、新加坡预算计划 12月29日定稿 1月内部发布、首店投资预算/资金启动','10、法务（于莹）：租约、供应链、营建、设备等合同撰写及审核','11、精益运营（李新林/何恒恒/高文彩）：1月底完成全岗位工时与人力成本测算、动线优化及工器具标准清单','12、项目管理：1月14日珍宝团队筹备启动会（实名分工/节点确认）、支援人员宿舍确认']},
       {h:'1月关键日历节点',lines:['12/28 业绩增长策略发布会、国际部目标发布会；12/29 with JUMBO 新加坡27年财务预算会议；12/30 首店平面图纸沟通','1/4 珍宝爱德华抵达马来开启带训；1/6 with JUMBO PM周会/BD选址会/人力/菜单沟通；1/8 集团启新年会；1/9 国际事业部2026年度总结及2027目标发布','1/11–1/16 新加坡出差、方皓 QA 沟通培训；1/14 ★珍宝团队筹备启动会；1/15 ★Asia Square 进场拆除（前置确认租约/授权/保险及许可）','1/18 业绩增长策略共识会（集团）；1/20–1/25 国际营运训练体系资料（新加坡应用）','1/27 ★1月里程碑验收会（PM周会）with Angie&雪总、业绩增长策略发布会（集团）09:00-16:00；1/28 国际事业部策略发布会、支援管理团队名单确定（2名店长+4名管理组）']}
-    ]}
-  ];
-  var SM_DOCS=[
+    ]},
     {who:'殷一行',board:'4 品牌增长',tag:'VOC 与差评闭环',cls:'',title:'2026年12月顾客之声（VOC）与差评闭环追踪清单',file:'顾客满意-殷一行.docx · 截至12月28日 PBJ／IOI（含 PBJ 新店试餐线下调研反馈）',summary:'Google Maps：PBJ 评论 20 条、差评 12 条（60%）；IOI 29 条、差评 6 条（20.7%）。舆论红线：IOI 宠物进店。线上渠道 6 类反馈 + PBJ 新店试餐线下调研 4 类反馈；含即时 J1–J8、长期 L1–L5 整改台账。',sections:[
       {h:'一、本月评论与红线',lines:['PBJ：20 条评论、12 条差评、差评率 60%，服务与出品为集中问题','IOI：29 条评论、6 条差评、差评率 20.7%（其中 1 条差评内容为 PBJ，不计入 IOI 归属）','舆论红线｜宠物进店（IOI 门店）：顾客反映猫进入用餐区，引发卫生顾虑，建议加强宠物入店管理']},
       {h:'三、线上渠道反馈分类与责任人',lines:['产品品质（李小乐/吴多霞/张霞）、服务收银（王顺成/王欢/吴多霞）、食品安全（王顺成/王欢/方皓）、报货问题（王顺成/王欢）、门店空间（李梦/王顺成/王欢）、市场活动（殷一行/Leemyen/文晴）','正向亮点：PBJ 白切鸡、蒸蛋、菠萝茶与分量价值；IOI 白切鸡、麻婆豆腐、酸菜鱼、炸鸡与价格实惠、免费续饭','市场机会：厦大马分校学生建议在 Bell Avenue 开店；评论区及私信 12 位网友催促上外卖']},
@@ -784,8 +770,6 @@ function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
     var el=document.getElementById('strategy-materials');if(!el)return;
     var idx=3;
     var noPend=SM_PENDING.length?(idx++):0;
-    var noOld=SM_DOCS_OLD.length?idx++:0;
-    var noChk=idx++;
     function detail(d,pill){
       var out='<details class="sm-details"><summary><span class="sm-tag '+d.cls+'">'+escapeHtml(d.board)+'</span><span>'+escapeHtml(d.who)+' · '+escapeHtml(d.title)+'</span>'+pill+'</summary><div class="bd">'
         +'<div class="sm-sub">来源文件：'+escapeHtml(d.file)+'</div>'
@@ -799,7 +783,7 @@ function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
       return out+'</div></details>';
     }
     var h='<div class="sm-card"><div class="sm-h"><span class="sm-title">策略发布会材料目录 · 2027年1月</span><span class="sm-pill done">已提交 '+SM_DOCS.length+' 份</span>'+(SM_PENDING.length?'<span class="sm-pill pending">修改中 '+SM_PENDING.length+' 份</span>':'<span class="sm-pill done">材料已收齐</span>')+'<span class="sm-sub">PMO（孙礼彤）归档</span></div>'
-      +'<div class="sm-note">归档逻辑：① 总览层为「营运目标看板 · 更新版」（整理于 2026-12-30，融合 营运目标看板_IOI更新版.html 与国际部重点一页纸(1).xlsx：IOI 食材成本率、月度营业总额关键路径已刷新，BJ 补入 GM 评分 ≥4.5 分及 5 条关键路径）；② 已提交材料按板块与负责人归档，与桌面「12.29 发布会各板块资料」中的 4 份板块文件一一对应（文件夹共 5 个文件，另 1 份为总览用的 ① 营运目标看板），点开可看关键路径与明细；③ 早期提交的两份门店一页纸、新加坡 1 月项目月历已分别并入更新版看板与「团队月历」模块，移入 '+(noOld||'—')+' 备查、不重复计数；④ 所有带「待填」的字段保持原样，等负责人补齐。</div></div>';
+      +'<div class="sm-note">归档逻辑：① 总览层为「营运目标看板 · 更新版」（整理于 2026-12-30，融合 营运目标看板_IOI更新版.html 与国际部重点一页纸(1).xlsx：IOI 食材成本率、月度营业总额关键路径已刷新，BJ 补入 GM 评分 ≥4.5 分及 5 条关键路径）；② 已提交材料按板块与负责人归档：桌面「12.29 发布会各板块资料」内 4 份板块文件 + 新加坡 1 月项目月历（原文件已不在文件夹，内容对应「团队月历」模块），点开可看关键路径与明细；③ 所有带「待填」的字段保持原样，等负责人补齐。</div></div>';
     h+='<div class="sm-card"><div class="sm-h"><span class="sm-title">① 营运目标看板（PMO 整合总览 · 更新版）</span><span class="sm-tag lai">IOI 门店</span><span class="sm-tag pmo">BJ 门店</span><span class="sm-pill done">整理于 2026-12-30</span><span class="sm-sub">王欢 + 王顺成整合 · 按门店分列，不混排不对标</span></div><div class="sm-grid">';
     SM_BOARD.forEach(function(b){
       h+='<div class="sm-store '+b.cls+'"><div class="sm-store-h"><b>'+escapeHtml(b.store)+'</b><span class="sm-sub">'+escapeHtml(b.who)+'</span></div><div class="sm-kpis">';
@@ -813,21 +797,14 @@ function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
       h+='</div>';
     });
     h+='</div><div class="sm-hint">来源：生意管理-营运目标看板.html（更新版 · 整理于 2026-12-30，融合 营运目标看板_IOI更新版.html 与 国际部重点一页纸(1).xlsx，原文与责任部门一并保留）。相较早期版本：IOI 食材成本率关键路径改为「应产率差异率控制在 0.8% 以下」＋「本月目标 5 名伙伴通过岗位鉴定（带训提通过率）」；IOI 月度营业总额关键动作改为「每天 10:30–11:30 与 14:00–17:00 写字楼线下 MSM 推广，日均 50 份套餐、预计 750 马币／日」＋「WhatsApp 私域新增 500 位」＋「本月 3 次写字楼拜访、争取 1 家签约企业客户」；BJ 新增「GM 评分（全平台顾客满意度）不低于 4.5 分」及现场收集反馈／卫生提升／服务提升／好评邀约／差评处理 5 条关键路径。营业总额统一按 K 显示（IOI 原表 630000 = 630K，BJ 原表 520K）。王顺成、王欢两份门店一页纸的门店目标已并入本看板。</div></div>';
-    h+='<div class="sm-card"><div class="sm-h"><span class="sm-title">② 已提交发布材料（按板块归档）</span><span class="sm-sub">点击展开查看明细原文 · 对应文件夹内 4 份板块材料（含 PBJ 试餐线下调研、产品标准落地、食品安全、团队建设）</span></div>';
+    h+='<div class="sm-card"><div class="sm-h"><span class="sm-title">② 已提交发布材料（按板块归档）</span><span class="sm-sub">点击展开查看明细原文 · 4 份板块材料（PBJ 试餐线下调研、产品标准落地、食品安全、团队建设）+ 新加坡 1 月项目月历</span></div>';
     SM_DOCS.forEach(function(d){h+=detail(d,'<span class="sm-pill done">已提交</span>');});
     h+='</div>';
-    if(SM_DOCS_OLD.length){
-      h+='<div class="sm-card"><div class="sm-h"><span class="sm-title">'+noOld+' 早期提交材料（已并入，不重复计数）</span><span class="sm-sub">保留原文备查 · 口径以 ① 更新版看板与「团队月历」模块为准</span></div>';
-      SM_DOCS_OLD.forEach(function(d){h+=detail(d,'<span class="sm-pill pending">已并入</span>');});
-      h+='</div>';
-    }
     if(SM_PENDING.length){
       h+='<div class="sm-card"><div class="sm-h"><span class="sm-title">'+noPend+' 修改中 · 待提交</span><span class="sm-pill pending">'+SM_PENDING.length+' 位负责人</span><span class="sm-sub">收到本人定稿后再加入，不预填</span></div><div class="sm-pend-grid">';
       SM_PENDING.forEach(function(p){h+='<div class="sm-pend"><b>'+escapeHtml(p.who)+' · '+escapeHtml(p.board)+'</b>'+escapeHtml(p.note)+'</div>';});
       h+='</div></div>';
     }
-    h+='<div class="sm-card"><div class="sm-h"><span class="sm-title">'+noChk+' PMO 发布前待核对</span><span class="sm-sub">材料交叉核对提示</span></div>'
-      +'<div class="sm-warn" style="margin-top:0"><b>PMO 发布前待核对：</b>① 更新版看板仍有「待填」：两店市场活动承接、市场调研数据（IOI 关键路径写「暂无」、BJ 写「待填」），需市场与两店补齐；② 殷一行 VOC 下月目标 4 项均为【营运填写】，台账「营运预计完成时间」与闭环复核责任人／日期／评分变化待填；线下调研反馈（PBJ 新店试餐 4 类）已并列在线上渠道之后；③ 方皓 PPT 明确 12 月 IOI 案例不代表 1 月目标，IOI 两项高风险（虫害迹象、冷链失控，截至 12-23）关闭状态待复核，文件名为「方浩」、署名为「方皓」；④ 吴多霞「原始一页纸」主口径（基层 8 人、培养对象 5 人）与「原始数量拆解」建议值（基层 6 人、培养对象 4 人、另含 PDP 建立率）不一致，需会上确认最终口径；⑤ 李小乐标准落地页节点与吴多霞「29 号目标发布会专项」一致，但门店改造、酸菜鱼恢复售卖、甜品咖啡销量、阿芙佳朵下架属门店执行口径，需与更新版看板及两店确认；⑥ BJ 顾客满意关键路径⑤原文为「主动联系顾客，删除差评」，措辞建议会上确认统一口径；⑦ 与上一版相比，最新版看板不再包含「标准落地与团队建设 · 两店共列」对照表（源自国际部重点一页纸(1).xlsx 隐藏行），本页按最新版未收录，如需保留请会上确认。</div></div>';
     el.innerHTML=sanitizeHtml(h);
   }
 
