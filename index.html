@@ -284,11 +284,12 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 .sent-foot{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:10px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .sent-tag{border-radius:4px;padding:1px 6px;background:var(--peach-bg);color:#C6772E;font-weight:600}
 .sent-note-line{font-size:10.5px;color:#8C8BA6;margin-top:7px;line-height:1.55}
+.og-rate{font-size:9.5px;font-weight:700;color:#2C9C74;background:#E9F9F1;border-radius:5px;padding:1px 7px;margin-left:7px;white-space:nowrap}
 
 </style>
 </head>
 <body>
-<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-01 20:14，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
+<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-01 20:37，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
 <div class="app">
 <aside class="side">
   <div class="logo">
@@ -876,7 +877,10 @@ function renderSentiment(){
       var names=Object.keys(groups).sort(function(a,b){var d=ownerRank(a)-ownerRank(b);return d?d:a.localeCompare(b,'zh');});
       names.forEach(function(n){
         var list=groups[n],hi=list.filter(function(r){return r['优先级']==='高';}).length;
-        html+='<details class="ogroup" open><summary><span class="og-name"><i class="og-dot"></i>'+escapeHtml(n)+'</span>'+(hi?'<span class="og-red">高 '+hi+'</span>':'')+'<span class="og-count">共 '+list.length+' 项</span></summary><div class="og-list">';
+        var ownAll=STATE.strategy.filter(function(r){return ownerPrimary(r['负责人'])===n;});
+        var ownDone=ownAll.filter(function(r){return r['状态']==='已完成';}).length;
+        var rate=ownAll.length?Math.round(ownDone*100/ownAll.length):0;
+        html+='<details class="ogroup" open><summary><span class="og-name"><i class="og-dot"></i>'+escapeHtml(n)+'</span>'+(hi?'<span class="og-red">高 '+hi+'</span>':'')+'<span class="og-count">共 '+list.length+' 项</span>'+(ownAll.length?'<span class="og-rate" title="已完成 '+ownDone+'/'+ownAll.length+' 项（按该责任人全部待办统计，不受状态筛选影响）">完成率 '+rate+'% · '+ownDone+'/'+ownAll.length+'</span>':'')+'</summary><div class="og-list">';
         list.forEach(function(r){html+=todoItemHtml(r,key);});
         html+='</div></details>';
       });
