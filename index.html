@@ -264,14 +264,41 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 .sent-pill.xhs{background:var(--pink-bg);color:var(--pink)}
 @media(max-width:640px){.side{width:108px;flex:0 0 108px;padding:10px 5px 0}.logo-title{font-size:10px;letter-spacing:.06em}.navi{font-size:10px;padding:6px 5px;gap:4px}.subnav{margin-left:5px;padding-left:5px}.navi-sub{font-size:9.5px;padding:5px 4px;white-space:nowrap}.navi .ico{width:12px;height:12px;flex:0 0 12px}.content{padding:0 10px 30px}.banner{padding:14px}.search{width:150px}.r-kpi{grid-template-columns:1fr 1fr}.barrow .lb{width:106px;flex-basis:106px}.today-stats{grid-template-columns:1fr}}
 
-.hm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:2px}
-.hm-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:5px;min-width:0}
-.hm-k{font-size:9.5px;font-weight:800;letter-spacing:.05em;color:#A4A3BA}
-.hm-t{font-size:13px;font-weight:800;color:var(--ink)}
-.hm-v{font-size:11px;color:#5B5A74;line-height:1.65}
-.hm-v b{font-weight:800;color:var(--ink)}
-.hm-note{font-size:10px;color:#8C8BA6;line-height:1.55}
-.hm-btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}
+.hm-hero{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;border-radius:18px;border:1px solid rgba(255,255,255,.9);box-shadow:0 8px 22px rgba(110,110,180,.08);margin-bottom:12px;background:radial-gradient(circle at 92% -20%, rgba(124,107,240,.22), transparent 46%),radial-gradient(circle at 2% 130%, rgba(91,155,248,.20), transparent 46%),linear-gradient(115deg,#F1EEFF,#F7F4FF 45%,#EAF4FF)}
+.hm-hero-l{min-width:0}
+.hm-hero-tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.14em;color:#7C6BF0;background:rgba(255,255,255,.7);border:1px solid rgba(124,107,240,.16);border-radius:99px;padding:2px 9px}
+.hm-hero-title{margin-top:8px;font-size:20px;font-weight:800;letter-spacing:.01em;color:#2B2A44}
+.hm-hero-sub{margin-top:3px;font-size:11px;color:#6B7A96}
+.hm-hero-r{display:flex;gap:8px;flex-wrap:wrap}
+.hm-stat{background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.95);border-radius:13px;padding:8px 16px 7px;min-width:86px;text-align:center;box-shadow:0 3px 10px rgba(110,110,170,.07)}
+.hm-stat b{display:block;font-size:21px;font-weight:800;line-height:1.1;letter-spacing:-.01em}
+.hm-stat span{display:block;font-size:9.5px;color:#8C8BA6;margin-top:3px;white-space:nowrap}
+.hm-stat b.s-red{color:#E25B6B}
+.hm-stat b.s-purple{color:#6A57E0}
+.hm-stat b.s-mint{color:#1E9E76}
+.hm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hm-card{--ac:#7C6BF0;--acl:#EDEAFF;--acd:#5C48D8;position:relative;overflow:hidden;background:#fff;border:1px solid #ECEAF6;border-radius:16px;padding:16px 18px 15px;display:flex;flex-direction:column;gap:6px;min-width:0;box-shadow:0 6px 16px rgba(96,96,170,.06);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.hm-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(96,96,170,.13);border-color:var(--acl)}
+.hm-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--ac),rgba(255,255,255,0))}
+.hm-pink{--ac:#F17C9C;--acl:#FFE7EE;--acd:#D64C74}
+.hm-mint{--ac:#35B98C;--acl:#E2F8EF;--acd:#178F6C}
+.hm-blue{--ac:#5B9BF8;--acl:#E6F1FF;--acd:#3272D6}
+.hm-purple{--ac:#7C6BF0;--acl:#EDEAFF;--acd:#5C48D8}
+.hm-peach{--ac:#F3A765;--acl:#FFF0DF;--acd:#C97A2E}
+.hm-teal{--ac:#3BB4C9;--acl:#E2F6FA;--acd:#1E8FA6}
+.hm-top{display:flex;align-items:center;gap:9px}
+.hm-ico{width:36px;height:36px;flex:0 0 36px;border-radius:11px;background:var(--acl);color:var(--ac);display:flex;align-items:center;justify-content:center}
+.hm-ico svg{width:19px;height:19px;display:block}
+.hm-k{font-size:9.5px;font-weight:800;letter-spacing:.07em;color:var(--acd);opacity:.82}
+.hm-t{font-size:14.5px;font-weight:800;color:var(--ink);letter-spacing:.01em}
+.hm-v{font-size:11.5px;color:#5B5A74;line-height:1.7}
+.hm-v b{font-weight:800;color:#2C2B3F;font-size:13px}
+.hm-note{font-size:10px;color:#9A99B4;line-height:1.55}
+.hm-btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.hm-btn{border:none;font-family:inherit;font-size:10.5px;font-weight:700;padding:5px 12px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;background:var(--acl);color:var(--acd);transition:background .15s,color .15s}
+.hm-btn:hover{background:var(--ac);color:#fff}
+@media(max-width:1080px){.hm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.hm-grid{grid-template-columns:1fr}.hm-hero{padding:14px 16px}.hm-hero-title{font-size:17px}.hm-stat{padding:7px 12px;min-width:78px}.hm-stat b{font-size:18px}}
 
 .sent-note{background:var(--pink-bg);color:#B5486A;border-radius:8px;padding:9px 12px;font-size:11px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .sent-note b{font-weight:800}
@@ -355,7 +382,7 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 </style>
 </head>
 <body>
-<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-02 01:28，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
+<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-02 01:34，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
 <div class="app">
 <aside class="side">
   <div class="logo">
@@ -427,8 +454,8 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
     <div class="empty" id="global-status">正在加载工作台数据…</div>
 
     <section class="row view active" data-view="home" id="view-home">
-      <div class="card c-white" id="home">
-        <div class="ch"><span class="ct"><span class="ci" style="background:var(--purple-bg); color:var(--purple)">⌂</span>国际部 PMO 工作台 · 首页</span><span class="sm-sub">各模块入口与关键数字速览</span></div>
+      <div id="home">
+        <div class="hm-hero" id="home-hero"></div>
         <div class="hm-grid" id="home-grid"></div>
       </div>
     </section>
@@ -601,24 +628,41 @@ function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
   }
   function renderHome(){
     var el=document.getElementById('home-grid');if(!el)return;
+    var heroEl=document.getElementById('home-hero');
     var sent=(STATE.sentiment||[]),sentOpen=sent.filter(function(r){return isOpen(r['状态']);}).length;
     var st=(STATE.strategy||[]),stOpen=st.filter(function(r){return isOpen(r['状态']);}).length;
     var rv=(STATE.review||[]),rvOpen=rv.filter(function(r){return isOpen(r['状态']);}).length;
     function last(store){var l=(STATE.revenue||[]).filter(function(r){return r['store']===store;});l.sort(function(x,y){return String(y['date']).localeCompare(String(x['date']));});return l.length?l[0]:null;}
     function n(v){return v===null||v===undefined?'—':Number(v).toLocaleString('en-US');}
     var a=last('一店'),b=last('二店');
+    if(heroEl){
+      heroEl.innerHTML=sanitizeHtml('<div class="hm-hero-l"><div class="hm-hero-tag">今日速览</div><div class="hm-hero-title">一屏看全 6 个模块</div><div class="hm-hero-sub">舆情窗口 · 每日营业额 · 团队月历 · 策略发布会 · 经营复盘会 · 会议闭环节奏</div></div>'
+        +'<div class="hm-hero-r">'
+        +'<div class="hm-stat"><b class="s-red">'+sentOpen+'</b><span>差评未闭环</span></div>'
+        +'<div class="hm-stat"><b class="s-purple">'+(stOpen+rvOpen)+'</b><span>会议 To Do 未完成</span></div>'
+        +'<div class="hm-stat"><b class="s-mint">'+SM_DOCS.length+'</b><span>板块材料已提交</span></div>'
+        +'</div>');
+    }
+    var ICO={
+      sent:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.6a8.2 8.2 0 0 1-11.9 7.3L4 20l1.1-4.8A8.2 8.2 0 1 1 21 11.6z"/><path d="M12 7.9v3.4"/><circle cx="12" cy="14.9" r=".7" fill="currentColor" stroke="none"/></svg>',
+      rev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16"/><path d="M7.5 16.5v-4.2M12 16.5V7.8M16.5 16.5V9.6"/></svg>',
+      cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.6"/><path d="M3.5 10h17M8.2 3.4v3.2M15.8 3.4v3.2"/></svg>',
+      target:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12.4" rx="2.2"/><path d="M12 16.4v4M8.2 20.4h7.6"/><path d="M7.8 11.2l2.6-2.6 2.1 2.1 3.7-3.9"/></svg>',
+      review:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.4" width="14" height="16.6" rx="2.6"/><path d="M9 4.4V3.2h6v1.2"/><path d="M8.8 12.6l2.2 2.2 4.2-4.4"/></svg>',
+      clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.1 2"/></svg>'
+    };
     var cards=[
-      {k:'工作台 · 每日同步',t:'客户差评舆情窗口',v:'共 <b>'+sent.length+'</b> 条差评 · 未闭环 <b>'+sentOpen+'</b> 条',note:'每日 19:00 检查马来营运部群内殷一行发布的顾客差评',btn:[['一店 · IOI','sentiment1'],['二店 · PBJ','sentiment2']]},
-      {k:'工作台 · 每日同步',t:'每日营业额',v:'一店最近 <b>'+escapeHtml(a?String(a['date']):'—')+'</b>：预估 '+n(a&&a['预估营业额'])+' ／ 实际 '+n(a&&a['实际营业额'])+'<br>二店最近 <b>'+escapeHtml(b?String(b['date']):'—')+'</b>：预估 '+n(b&&b['预估营业额'])+' ／ 实际 '+n(b&&b['实际营业额']),note:'每日 08:00 同步群内播报（单位：马币 RM）',btn:[['一店 · IOI','revenue1'],['二店 · PBJ','revenue2']]},
-      {k:'团队协同',t:'团队月历',v:'实时载入 team.sunlitong.top，页面内可直接切换成员月历与协作人视图',note:'',btn:[['进入团队月历','teamcal']]},
-      {k:'会议闭环',t:'策略发布会',v:'会议 To Do List 未完成 <b>'+stOpen+'</b> 项 · 目标看板已提交 <b>'+SM_DOCS.length+'</b> 份',note:'12.29 国际部目标发布会',btn:[['会议 To Do List','strategy'],['各板块目标看板','boardgoals']]},
-      {k:'会议闭环',t:'经营复盘会',v:'会议 To Do List 共 <b>'+rv.length+'</b> 项 · 未完成 <b>'+rvOpen+'</b> 项',note:'经营复盘会后由孙礼彤同步录入',btn:[['会议 To Do List','review']]},
-      {k:'数据与洞察',t:'会议闭环节奏',v:'25 号审核材料 → 28 号集团策略发布会 → 29 号国际部发布会 → 次月 5 号经营复盘 → 16 号半月跟进 → 回到 25 号',note:'2027 年 1 月起执行',btn:[['查看节奏','rhythm']]}
+      {cls:'hm-pink',ico:ICO.sent,k:'工作台 · 每日同步',t:'客户差评舆情窗口',v:'共 <b>'+sent.length+'</b> 条差评 · 未闭环 <b>'+sentOpen+'</b> 条',note:'每日 19:00 检查马来营运部群内殷一行发布的顾客差评',btn:[['一店 · IOI','sentiment1'],['二店 · PBJ','sentiment2']]},
+      {cls:'hm-mint',ico:ICO.rev,k:'工作台 · 每日同步',t:'每日营业额',v:'一店最近 <b>'+escapeHtml(a?String(a['date']):'—')+'</b>：预估 '+n(a&&a['预估营业额'])+' ／ 实际 '+n(a&&a['实际营业额'])+'<br>二店最近 <b>'+escapeHtml(b?String(b['date']):'—')+'</b>：预估 '+n(b&&b['预估营业额'])+' ／ 实际 '+n(b&&b['实际营业额']),note:'每日 08:00 同步群内播报（单位：马币 RM）',btn:[['一店 · IOI','revenue1'],['二店 · PBJ','revenue2']]},
+      {cls:'hm-blue',ico:ICO.cal,k:'团队协同',t:'团队月历',v:'实时载入 team.sunlitong.top，页面内可直接切换成员月历与协作人视图',note:'',btn:[['进入团队月历','teamcal']]},
+      {cls:'hm-purple',ico:ICO.target,k:'会议闭环',t:'策略发布会',v:'会议 To Do List 未完成 <b>'+stOpen+'</b> 项 · 目标看板已提交 <b>'+SM_DOCS.length+'</b> 份',note:'12.29 国际部目标发布会',btn:[['会议 To Do List','strategy'],['各板块目标看板','boardgoals']]},
+      {cls:'hm-peach',ico:ICO.review,k:'会议闭环',t:'经营复盘会',v:'会议 To Do List 共 <b>'+rv.length+'</b> 项 · 未完成 <b>'+rvOpen+'</b> 项',note:'经营复盘会后由孙礼彤同步录入',btn:[['会议 To Do List','review']]},
+      {cls:'hm-teal',ico:ICO.clock,k:'数据与洞察',t:'会议闭环节奏',v:'25 号审核材料 → 28 号集团策略发布会 → 29 号国际部发布会 → 次月 5 号经营复盘 → 16 号半月跟进 → 回到 25 号',note:'2027 年 1 月起执行',btn:[['查看节奏','rhythm']]}
     ];
     var h='';
     cards.forEach(function(c){
-      h+='<div class="hm-card"><div class="hm-k">'+escapeHtml(c.k)+'</div><div class="hm-t">'+escapeHtml(c.t)+'</div><div class="hm-v">'+c.v+'</div>'+(c.note?'<div class="hm-note">'+escapeHtml(c.note)+'</div>':'')+'<div class="hm-btns">';
-      c.btn.forEach(function(x){h+='<button class="more" data-go="'+x[1]+'">'+escapeHtml(x[0])+' ›</button>';});
+      h+='<div class="hm-card '+c.cls+'"><div class="hm-top"><span class="hm-ico">'+c.ico+'</span><span class="hm-k">'+escapeHtml(c.k)+'</span></div><div class="hm-t">'+escapeHtml(c.t)+'</div><div class="hm-v">'+c.v+'</div>'+(c.note?'<div class="hm-note">'+escapeHtml(c.note)+'</div>':'')+'<div class="hm-btns">';
+      c.btn.forEach(function(x){h+='<button class="hm-btn" data-go="'+x[1]+'">'+escapeHtml(x[0])+' ›</button>';});
       h+='</div></div>';
     });
     el.innerHTML=sanitizeHtml(h);
