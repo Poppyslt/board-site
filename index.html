@@ -334,7 +334,7 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 </style>
 </head>
 <body>
-<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-01 23:23，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
+<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-01 23:27，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://pmo.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">个人工作台 ↗</a><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
 <div class="app">
 <aside class="side">
   <div class="logo">
@@ -979,9 +979,10 @@ function fmtNum(v){return v===null||v===undefined?'—':Number(v).toLocaleString
   }
 
 function lxSetText(id,v){var e=document.getElementById(id);if(e)e.textContent=v;}
+  function lxDone(r){return !isOpen(r['状态']);}
   function renderLxRates(){
     var rows=STATE.strategy||[];
-    var total=rows.length,done=rows.filter(function(r){return isDone(r);}).length,open=total-done;
+    var total=rows.length,done=rows.filter(lxDone).length,open=total-done;
     var pct=total?Math.round(done*100/total):0;
     lxSetText('lx-k-total',String(total));lxSetText('lx-k-done',String(done));
     lxSetText('lx-k-open',String(open));lxSetText('lx-k-rate',pct+'%');
@@ -993,7 +994,7 @@ function lxSetText(id,v){var e=document.getElementById(id);if(e)e.textContent=v;
     var names=Object.keys(groups).sort(function(a,b){var d=ownerRank(a)-ownerRank(b);return d?d:a.localeCompare(b,'zh');});
     var html='';
     names.forEach(function(n){
-      var d=groups[n].filter(function(r){return isDone(r);}).length,t=groups[n].length;
+      var d=groups[n].filter(lxDone).length,t=groups[n].length;
       var p=t?Math.round(d*100/t):0,cls=p>=80?'ok':(p<40?'mid':'');
       html+='<div class="lx-rate" data-lx-owner="'+escapeHtml(n)+'"><div class="lx-rate-top"><i class="lx-rate-dot"></i><span class="lx-rate-name">'+escapeHtml(n)+'</span><span class="lx-rate-pct">'+p+'%</span></div>'
         +'<div class="lx-rate-meta">已完成 '+d+' / '+t+' 项</div><div class="lx-bar"><i class="'+cls+'" style="width:'+p+'%"></i></div></div>';
